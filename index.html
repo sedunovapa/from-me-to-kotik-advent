@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Декабрь для тебя</title>
+  <meta name="description" content="Адвент-календарь с подарками на каждый день декабря.">
+  <meta name="theme-color" content="#071a15">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Ctext%20y='.9em'%20font-size='90'%3E%F0%9F%8E%81%3C/text%3E%3C/svg%3E">
+  <style>
+:root{color-scheme:dark;--bg-deep: #04110d;--bg-mid: #0a2019;--bg-soft: #123528;--cream: #fbf2e2;--cream-soft: #d9c9b0;--gold: #e8c877;--gold-deep: #b98f43;--red: #b8393f;--rose: #e6a4ad;--ink: #2a1c14;--serif: Georgia, "Times New Roman", serif;--sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif}*{box-sizing:border-box}html{min-height:100%}body{margin:0;min-height:100vh;overflow-x:hidden;background:radial-gradient(1100px 650px at 50% -8%,#1c4a37 0%,transparent 62%),radial-gradient(720px 540px at -5% 106%,#143a2b 0%,transparent 60%),radial-gradient(720px 540px at 105% 106%,#143a2b 0%,transparent 60%),linear-gradient(180deg,#071a15,#04110d);background-attachment:fixed;color:var(--cream);font-family:var(--serif)}[hidden]{display:none!important}.svg-defs{position:absolute;width:0;height:0;overflow:hidden}.bokeh,.snow,.confetti-layer{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}.confetti-layer{z-index:2}.bokeh span{position:absolute;width:var(--size);height:var(--size);border-radius:50%;background:radial-gradient(circle,#e8c87740,#e8c87700 70%);filter:blur(2px);opacity:.5;animation:drift var(--dur) ease-in-out var(--delay) infinite alternate}@keyframes drift{0%{transform:translateZ(0) scale(1)}to{transform:translate3d(22px,-34px,0) scale(1.16)}}.snow span{position:absolute;top:-12px;width:var(--size);height:var(--size);border-radius:50%;background:#fbf2e2cc;box-shadow:0 0 6px #fff6;opacity:.7;animation:snowfall var(--dur) linear var(--delay) infinite}@keyframes snowfall{0%{transform:translate3d(0,-6vh,0);opacity:0}12%{opacity:.8}88%{opacity:.8}to{transform:translate3d(var(--drift),106vh,0);opacity:0}}.confetti{position:absolute;top:-24px;width:8px;height:12px;border-radius:2px;background:var(--c);opacity:.75;animation:confetti-fall var(--dur) linear var(--delay) infinite}@keyframes confetti-fall{0%{transform:translate3d(0,-6vh,0) rotate(0);opacity:0}10%{opacity:.8}to{transform:translate3d(var(--drift),108vh,0) rotate(720deg);opacity:0}}.confetti-burst{position:absolute;width:9px;height:13px;border-radius:2px;background:var(--c);z-index:2;animation:burst 1s cubic-bezier(.2,.6,.4,1) forwards}@keyframes burst{0%{transform:translate(-50%,-50%) rotate(0) scale(1);opacity:1}to{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy) + 170px)) rotate(var(--rot)) scale(.55);opacity:0}}.top-decor{position:absolute;top:0;left:0;right:0;height:clamp(140px,30vw,280px);overflow:hidden;pointer-events:none;z-index:0}.garland{display:block;width:100%;height:100%}.light{transform-box:fill-box;transform-origin:center;animation:twinkle 2.4s ease-in-out infinite alternate;animation-delay:var(--d, 0s)}@keyframes twinkle{0%{opacity:.4}to{opacity:1}}.lantern-glow{transform-box:fill-box;transform-origin:center;animation:lantern 3s ease-in-out infinite alternate}@keyframes lantern{0%{opacity:.4}to{opacity:.95}}.fir{position:fixed;bottom:-44px;width:clamp(160px,24vw,300px);opacity:.55;pointer-events:none;filter:drop-shadow(0 0 20px #00000055);z-index:0}.fir--left{left:-34px;transform:rotate(-8deg)}.fir--right{right:-34px;transform:scaleX(-1) rotate(-8deg)}.candy{position:fixed;bottom:-12px;width:clamp(44px,7vw,78px);opacity:.8;pointer-events:none;filter:drop-shadow(0 6px 10px #00000066);z-index:0}.candy--left{left:20px;transform:rotate(-8deg)}.candy--right{right:20px;transform:rotate(8deg)}main{position:relative;z-index:1;max-width:600px;margin:0 auto;padding:clamp(150px,30vw,240px) 22px 56px}header{text-align:center;margin-bottom:34px}.eyebrow{font-family:var(--sans);font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);opacity:.85}h1{margin:14px 0 12px;font-weight:400;font-size:clamp(36px,9vw,58px);line-height:1.08;letter-spacing:.01em;color:#fdf6ea;text-shadow:0 2px 26px #00000066}header p{margin:0;color:var(--cream-soft);font-size:15px}header .hint{margin-top:10px;font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:#a9c4b5}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 12px;padding:6px 0 10px}.gift{position:relative;display:block;width:100%;aspect-ratio:1 / 1.06;padding:0;border:0;background:none;cursor:pointer;transform:rotate(var(--rotate, 0deg)) translateY(var(--lift, 0px)) scale(var(--scale, 1));transition:transform .28s cubic-bezier(.2,.8,.3,1),filter .2s;-webkit-tap-highlight-color:transparent;z-index:1}.gift:hover,.gift:focus-visible{outline:none;z-index:3;transform:rotate(var(--rotate, 0deg)) translateY(calc(var(--lift, 0px) - 5px)) scale(calc(var(--scale, 1) + .04))}.gift:focus-visible .gift__box{border-radius:12px;box-shadow:0 0 0 3px var(--gold),0 0 26px #e8c87788}.gift__box{position:absolute;inset:0;display:block}.gift__body{position:absolute;left:3%;right:3%;bottom:0;height:70%;border-radius:7px 7px 9px 9px;background:linear-gradient(155deg,var(--box-light) 0%,var(--box-dark) 100%);box-shadow:inset 0 -10px 18px #0000003d,inset 0 2px #ffffff26,0 12px 22px #0006}.gift__lid{position:absolute;left:0;right:0;top:22%;height:20%;border-radius:6px;background:linear-gradient(155deg,var(--lid-light) 0%,var(--lid-dark) 100%);box-shadow:0 5px 12px #0000004d,inset 0 1px #fff3;z-index:3;transition:transform .35s ease,opacity .35s ease}.gift__ribbon-v{position:absolute;top:18%;bottom:0;left:50%;width:15%;transform:translate(-50%);border-radius:2px;background:linear-gradient(180deg,var(--ribbon) 0%,var(--ribbon-dark) 100%);box-shadow:inset 0 0 5px #0000002e,0 0 0 1px #00000012;z-index:4}.gift__ribbon-h{position:absolute;left:3%;right:3%;top:42%;height:9%;background:linear-gradient(90deg,var(--ribbon-dark) 0%,var(--ribbon) 50%,var(--ribbon-dark) 100%);box-shadow:inset 0 0 4px #0000002e;z-index:4}.gift__bow{position:absolute;top:3%;left:50%;width:50%;height:22%;transform:translate(-50%);pointer-events:none;z-index:6}.gift__bow i{position:absolute;top:50%;width:46%;height:100%;border-radius:60% 60% 52% 52%/72% 72% 38% 38%;background:radial-gradient(circle at 35% 30%,var(--ribbon) 0%,var(--ribbon-dark) 80%);box-shadow:inset 0 0 6px #00000026}.gift__bow i:first-child{left:2%;transform:translateY(-50%) rotate(-26deg)}.gift__bow i:last-child{right:2%;transform:translateY(-50%) rotate(26deg)}.gift__bow:after{content:"";position:absolute;top:50%;left:50%;width:24%;height:64%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 40% 35%,var(--ribbon) 0%,var(--ribbon-dark) 85%);box-shadow:inset 0 0 4px #0003}.gift__tag{position:absolute;top:64%;left:50%;display:flex;align-items:center;justify-content:center;width:34%;aspect-ratio:1 / 1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 38% 32%,#fffdf6,#f4e6cc 68%,#dcc4a0);color:#3a2417;font-family:var(--sans);font-size:clamp(13px,4.2vw,18px);font-weight:700;line-height:1;box-shadow:0 3px 8px #00000040,inset 0 0 0 2px #fff8,inset 0 -2px 4px #00000015;z-index:5}
+  </style>
+  <style>
+.gift--c1{--box-light: #c9434b;--box-dark: #8f2630;--lid-light: #e06068;--lid-dark: #a52f39;--ribbon: #f2d489;--ribbon-dark: #c9a24b}.gift--c2{--box-light: #2f7a58;--box-dark: #1c4d38;--lid-light: #3f9469;--lid-dark: #225c42;--ribbon: #f7ecd2;--ribbon-dark: #d8c39a}.gift--c3{--box-light: #c79a4e;--box-dark: #8f6a2c;--lid-light: #e3bd72;--lid-dark: #a67d34;--ribbon: #b8393f;--ribbon-dark: #8f2730}.gift--c4{--box-light: #d98a97;--box-dark: #a55765;--lid-light: #efadb7;--lid-dark: #bb6a79;--ribbon: #fbf2e2;--ribbon-dark: #d9c6a8}.gift--c5{--box-light: #3c7f8a;--box-dark: #245560;--lid-light: #4f9aa6;--lid-dark: #2c6772;--ribbon: #f2d489;--ribbon-dark: #c9a24b}.gift--c6{--box-light: #8a3b6a;--box-dark: #5c2246;--lid-light: #a8507f;--lid-dark: #6d2b52;--ribbon: #f7ecd2;--ribbon-dark: #d8c39a}.gift.is-opened .gift__box{filter:saturate(.55) brightness(.82)}.gift.is-opened .gift__lid{transform:translateY(-7%) rotate(-4deg)}.gift.is-opened .gift__bow{opacity:.5}.gift.is-opened:after{content:"✓";position:absolute;top:-4px;right:-2px;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#2f7a58;color:var(--cream);font:700 12px/1 var(--sans);box-shadow:0 2px 6px #0006,0 0 0 2px var(--cream);z-index:8}.gift.is-opening{animation:gift-shake .9s ease-in-out both}@keyframes gift-shake{0%{transform:rotate(var(--rotate)) translateY(var(--lift)) scale(var(--scale))}20%{transform:rotate(calc(var(--rotate) - 5deg)) translateY(calc(var(--lift) - 3px)) scale(var(--scale))}40%{transform:rotate(calc(var(--rotate) + 5deg)) translateY(calc(var(--lift) - 3px)) scale(var(--scale))}60%{transform:rotate(calc(var(--rotate) - 4deg)) translateY(calc(var(--lift) - 5px)) scale(calc(var(--scale) + .05))}80%{transform:rotate(var(--rotate)) translateY(calc(var(--lift) - 8px)) scale(calc(var(--scale) + .08));filter:brightness(1.3)}to{transform:rotate(var(--rotate)) translateY(var(--lift)) scale(var(--scale));filter:brightness(1)}}.gift--final .gift__lid{box-shadow:0 0 0 2px var(--gold),0 5px 14px #0005}.gift--final .gift__tag{box-shadow:0 0 0 3px var(--gold),0 0 18px #e8c877aa,inset 0 0 0 2px #fff}.footer{margin-top:44px;text-align:center;font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#8fae9d}dialog{width:min(90vw,440px);padding:36px 30px 28px;border:1px solid #e0c27c;border-radius:20px;background:radial-gradient(130% 90% at 50% 0%,#fffdf7,#f8edd9 55%,#efdcc0);color:var(--ink);box-shadow:0 30px 90px #000000d0,inset 0 1px #fff,inset 0 0 0 6px #fff5;text-align:center;overflow:visible}dialog:before{content:"";position:absolute;top:14px;left:50%;width:46px;height:3px;transform:translate(-50%);border-radius:3px;background:linear-gradient(90deg,transparent,#c9a24b,transparent)}dialog::backdrop{background:radial-gradient(circle at 50% 40%,#0a2019cc,#020a07ee);backdrop-filter:blur(3px)}.dialog-top{display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:10px}.dialog-heart{color:var(--red);font-size:22px;line-height:1;filter:drop-shadow(0 0 6px #b8393f66);animation:heart-beat 1.6s ease-in-out infinite}@keyframes heart-beat{0%,to{transform:scale(1)}15%{transform:scale(1.18)}30%{transform:scale(1)}45%{transform:scale(1.12)}}dialog h2{margin:0;font-weight:400;font-size:clamp(24px,6vw,30px);color:#2f4d3f;letter-spacing:.01em}.symbols-line{margin:0 0 14px;font-size:22px;letter-spacing:.14em;line-height:1.3}dialog .task{margin:0 0 10px;font-size:clamp(19px,5.4vw,24px);line-height:1.55;overflow-wrap:anywhere;color:#2a1c14}dialog p{margin:0 0 12px;font-size:15px;line-height:1.55;color:#6a5747}.flirt{position:relative;margin:14px 0 4px;padding:14px 16px 13px;border:1px solid #eec2c6;border-radius:14px;background:linear-gradient(160deg,#fff3f1,#fbe3e4);color:#8f2b35;font-size:15px;font-style:italic;line-height:1.55}.flirt:before{content:"♥";position:absolute;top:-10px;left:14px;padding:0 6px;border-radius:6px;background:#fbe9e5;color:#d05a63;font-size:16px}.prize{display:inline-block;margin:16px 0 4px;padding:9px 18px;border:1px solid #d8b25e;border-radius:999px;background:linear-gradient(160deg,#fff4d2,#f0d79a);color:#6b4a12;font-family:var(--sans);font-size:14px;font-weight:600;box-shadow:0 3px 10px #00000018,inset 0 1px #fffa}dialog .notice{padding:10px 14px;border:1px solid #f0c2bd;border-radius:12px;background:#fff0ee;color:#a5342f;font-size:14px}#dice-panel{margin:16px 0 8px}.dice-face{font:54px/1.2 var(--serif);color:#2f4d3f}.dice-face.rolling{animation:roll 1.5s ease-in-out}@keyframes roll{0%{transform:rotate(0) scale(.8)}40%{transform:rotate(190deg) scale(1.18)}to{transform:rotate(360deg) scale(1)}}dialog button{margin-top:10px;padding:11px 30px;border:1px solid #2f6b4f;border-radius:999px;background:linear-gradient(160deg,#3f8a63,#2a5c44);color:var(--cream);font:600 14px var(--sans);letter-spacing:.04em;cursor:pointer;box-shadow:0 6px 16px #1c4d3855,inset 0 1px #fff3;transition:transform .15s,box-shadow .2s,filter .2s}dialog button:hover,dialog button:focus-visible{outline:none;transform:translateY(-1px);filter:brightness(1.08);box-shadow:0 9px 20px #1c4d3866,inset 0 1px #fff4}@media (min-width: 760px){main{max-width:1080px;padding:clamp(170px,22vw,280px) 48px 72px}.grid{grid-template-columns:repeat(7,minmax(0,1fr));gap:34px 18px}h1{font-size:56px}.gift__tag{font-size:17px}}@media (max-width: 640px){.fir{width:150px;opacity:.3}.candy{width:44px;opacity:.6}}@media (max-width: 380px){main{padding-inline:14px}.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 10px}.gift__tag{font-size:14px}}@media (prefers-reduced-motion: reduce){.gift.is-opening,.dice-face.rolling,.light,.lantern-glow,.dialog-heart,.bokeh span,.snow span,.confetti,.confetti-burst{animation-duration:.01ms!important;animation-iteration-count:1!important}.gift{transition:none}}
+  </style>
+</head>
+<body>
+  <div class="bokeh" aria-hidden="true"></div>
+  <div class="snow" aria-hidden="true"></div>
+  <div class="confetti-layer" aria-hidden="true"></div>
+
+  <svg width="0" height="0" class="svg-defs" aria-hidden="true">
+    <defs>
+      <g id="fir-branch">
+        <path d="M18 312 C 92 250 150 190 306 26" fill="none" stroke="#1f4a37" stroke-width="8" stroke-linecap="round"/>
+        <g stroke="#3f7a5f" stroke-width="4" stroke-linecap="round" fill="none">
+          <path d="M60 280 l-30 -12"/><path d="M64 270 l28 10"/>
+          <path d="M90 252 l-34 -10"/><path d="M94 242 l30 12"/>
+          <path d="M120 224 l-36 -8"/><path d="M124 214 l32 12"/>
+          <path d="M150 196 l-38 -6"/><path d="M154 186 l34 12"/>
+          <path d="M180 168 l-40 -4"/><path d="M184 158 l36 12"/>
+          <path d="M210 140 l-42 -2"/><path d="M214 130 l38 12"/>
+          <path d="M240 112 l-42 0"/><path d="M244 102 l40 12"/>
+          <path d="M270 84 l-40 2"/><path d="M274 74 l38 12"/>
+          <path d="M296 56 l-36 4"/><path d="M300 46 l34 12"/>
+        </g>
+        <g fill="#e6c37a">
+          <circle cx="86" cy="246" r="3"/>
+          <circle cx="146" cy="190" r="3"/>
+          <circle cx="206" cy="134" r="3"/>
+          <circle cx="266" cy="78" r="3"/>
+        </g>
+      </g>
+      <g id="candy-cane">
+        <path d="M60 210 V90 C60 46 92 24 116 48" fill="none" stroke="#fff6e8" stroke-width="18" stroke-linecap="round"/>
+        <path d="M60 210 V90 C60 46 92 24 116 48" fill="none" stroke="#c0392b" stroke-width="18" stroke-linecap="round" stroke-dasharray="14 14"/>
+        <path d="M60 210 V90 C60 46 92 24 116 48" fill="none" stroke="#ffffff55" stroke-width="4" stroke-linecap="round"/>
+      </g>
+    </defs>
+  </svg>
+
+  <div class="top-decor" aria-hidden="true">
+    <svg class="garland" viewBox="0 0 1200 280" preserveAspectRatio="xMidYMin slice">
+      <defs>
+        <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+          <feGaussianBlur stdDeviation="6" result="blur"/>
+          <feMerge>
+            <feMergeNode in="blur"/>
+            <feMergeNode in="SourceGraphic"/>
+          </feMerge>
+        </filter>
+        <radialGradient id="lantern-grad" cx="50%" cy="38%" r="65%">
+          <stop offset="0%" stop-color="#fff3c4"/>
+          <stop offset="50%" stop-color="#f0b85a"/>
+          <stop offset="100%" stop-color="#a84824"/>
+        </radialGradient>
+        <radialGradient id="ball-red" cx="35%" cy="30%" r="70%">
+          <stop offset="0%" stop-color="#ff9aa2"/>
+          <stop offset="55%" stop-color="#c94b58"/>
+          <stop offset="100%" stop-color="#7d2230"/>
+        </radialGradient>
+        <radialGradient id="ball-gold" cx="35%" cy="30%" r="70%">
+          <stop offset="0%" stop-color="#fff0c0"/>
+          <stop offset="55%" stop-color="#e6c37a"/>
+          <stop offset="100%" stop-color="#9a6a2a"/>
+        </radialGradient>
+        <radialGradient id="ball-green" cx="35%" cy="30%" r="70%">
+          <stop offset="0%" stop-color="#9be0bb"/>
+          <stop offset="55%" stop-color="#3f7a5f"/>
+          <stop offset="100%" stop-color="#1f4a37"/>
+        </radialGradient>
+        <radialGradient id="ball-cream" cx="35%" cy="30%" r="70%">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="55%" stop-color="#fbf1df"/>
+          <stop offset="100%" stop-color="#c9b18a"/>
+        </radialGradient>
+      </defs>
+
+      <path d="M-20 40 C 180 140, 360 10, 560 80 S 920 190, 1220 60" fill="none" stroke="#2a1a12" stroke-width="4" stroke-linecap="round"/>
+      <path d="M-20 40 C 180 140, 360 10, 560 80 S 920 190, 1220 60" fill="none" stroke="#e6c37a55" stroke-width="1.5" stroke-linecap="round"/>
+
+      <g filter="url(#glow)">
+        <circle class="light" cx="60" cy="80" r="6" fill="#ffd27a" style="--d:0s"/>
+        <circle class="light" cx="130" cy="110" r="6" fill="#ff9e7a" style="--d:.4s"/>
+        <circle class="light" cx="200" cy="128" r="6" fill="#9be0bb" style="--d:.8s"/>
+        <circle class="light" cx="270" cy="128" r="6" fill="#ffd27a" style="--d:1.2s"/>
+        <circle class="light" cx="340" cy="116" r="6" fill="#ff9e7a" style="--d:1.6s"/>
+        <circle class="light" cx="410" cy="92" r="6" fill="#9be0bb" style="--d:2s"/>
+        <circle class="light" cx="480" cy="72" r="6" fill="#ffd27a" style="--d:2.4s"/>
+        <circle class="light" cx="550" cy="72" r="6" fill="#ff9e7a" style="--d:2.8s"/>
+        <circle class="light" cx="620" cy="88" r="6" fill="#9be0bb" style="--d:.2s"/>
+        <circle class="light" cx="690" cy="112" r="6" fill="#ffd27a" style="--d:.6s"/>
+        <circle class="light" cx="760" cy="132" r="6" fill="#ff9e7a" style="--d:1s"/>
+        <circle class="light" cx="830" cy="144" r="6" fill="#9be0bb" style="--d:1.4s"/>
+        <circle class="light" cx="900" cy="142" r="6" fill="#ffd27a" style="--d:1.8s"/>
+        <circle class="light" cx="970" cy="126" r="6" fill="#ff9e7a" style="--d:2.2s"/>
+        <circle class="light" cx="1040" cy="102" r="6" fill="#9be0bb" style="--d:2.6s"/>
+        <circle class="light" cx="1110" cy="82" r="6" fill="#ffd27a" style="--d:3s"/>
+        <circle class="light" cx="1170" cy="72" r="6" fill="#ff9e7a" style="--d:3.4s"/>
+      </g>
+
+      <g>
+        <line x1="240" y1="132" x2="240" y2="168" stroke="#c9a24b" stroke-width="2"/>
+        <circle cx="240" cy="190" r="21" fill="url(#ball-red)"/>
+        <circle cx="233" cy="182" r="5" fill="#ffffff66"/>
+
+        <line x1="500" y1="75" x2="500" y2="110" stroke="#c9a24b" stroke-width="2"/>
+        <circle cx="500" cy="130" r="18" fill="url(#ball-gold)"/>
+        <circle cx="494" cy="123" r="4" fill="#ffffff77"/>
+
+        <line x1="780" y1="138" x2="780" y2="176" stroke="#c9a24b" stroke-width="2"/>
+        <circle cx="780" cy="199" r="22" fill="url(#ball-green)"/>
+        <circle cx="772" cy="190" r="5" fill="#ffffff66"/>
+
+        <line x1="1060" y1="100" x2="1060" y2="136" stroke="#c9a24b" stroke-width="2"/>
+        <circle cx="1060" cy="156" r="18" fill="url(#ball-cream)"/>
+        <circle cx="1054" cy="149" r="4" fill="#ffffffaa"/>
+      </g>
+
+      <g>
+        <line x1="380" y1="120" x2="380" y2="164" stroke="#c9a24b" stroke-width="2"/>
+        <rect x="362" y="164" width="36" height="48" rx="14" fill="url(#lantern-grad)" filter="url(#glow)"/>
+        <rect x="368" y="160" width="24" height="6" rx="3" fill="#7d2230"/>
+        <line x1="380" y1="212" x2="380" y2="228" stroke="#e6c37a" stroke-width="2"/>
+        <circle class="lantern-glow" cx="380" cy="188" r="10" fill="#fff3c4" opacity=".8"/>
+
+        <line x1="660" y1="100" x2="660" y2="144" stroke="#c9a24b" stroke-width="2"/>
+        <rect x="642" y="144" width="36" height="48" rx="14" fill="url(#lantern-grad)" filter="url(#glow)"/>
+        <rect x="648" y="140" width="24" height="6" rx="3" fill="#7d2230"/>
+        <line x1="660" y1="192" x2="660" y2="208" stroke="#e6c37a" stroke-width="2"/>
+        <circle class="lantern-glow" cx="660" cy="168" r="10" fill="#fff3c4" opacity=".8"/>
+
+        <line x1="950" y1="135" x2="950" y2="179" stroke="#c9a24b" stroke-width="2"/>
+        <rect x="932" y="179" width="36" height="48" rx="14" fill="url(#lantern-grad)" filter="url(#glow)"/>
+        <rect x="938" y="175" width="24" height="6" rx="3" fill="#7d2230"/>
+        <line x1="950" y1="227" x2="950" y2="243" stroke="#e6c37a" stroke-width="2"/>
+        <circle class="lantern-glow" cx="950" cy="203" r="10" fill="#fff3c4" opacity=".8"/>
+      </g>
+    </svg>
+  </div>
+
+  <svg class="fir fir--left" viewBox="0 0 320 320" aria-hidden="true"><use href="#fir-branch"/></svg>
+  <svg class="fir fir--right" viewBox="0 0 320 320" aria-hidden="true"><use href="#fir-branch"/></svg>
+  <svg class="candy candy--left" viewBox="0 0 140 230" aria-hidden="true"><use href="#candy-cane"/></svg>
+  <svg class="candy candy--right" viewBox="0 0 140 230" aria-hidden="true"><use href="#candy-cane"/></svg>
+
+  <main>
+    <header>
+      <div class="eyebrow">Декабрь · <span id="year"></span></div>
+      <h1>Твой декабрь<br>с сюрпризом</h1>
+      <p>Каждый день — коробка с подарком</p>
+      <p class="hint">Коробки перемешаны — ищи число</p>
+    </header>
+
+    <section class="grid" aria-label="Коробки с подарками"></section>
+
+    <footer class="footer">Сделано с любовью</footer>
+  </main>
+
+  <dialog>
+    <div class="dialog-top">
+      <span id="heart" class="dialog-heart" hidden>♥</span>
+      <h2 id="title"></h2>
+    </div>
+    <div class="symbols-line" id="symbols" hidden></div>
+    <div class="task" id="task"></div>
+    <p id="description" hidden></p>
+    <div id="flirt" class="flirt" hidden></div>
+    <div id="dice-panel" hidden>
+      <div id="dice-face" class="dice-face" aria-hidden="true">🎲</div>
+      <p id="detail" aria-live="polite"></p>
+    </div>
+    <div id="prize" class="prize" hidden></div>
+    <p id="notice" class="notice" hidden></p>
+    <button id="close" type="button">Закрыть</button>
+  </dialog>
+
+  <script>window.ADVENT_DATA = {"1":{"symbols":["💌"],"task":"Пусть этот месяц принесёт больше тепла, чем ты ждёшь, а я помогу 🩷","flirt":"","prize":""},"2":{"symbols":["💌"],"task":"Сегодня хороший день, чтобы не спешить: всё важное успеется (даже если пришлось ехать в офис). А вечером можешь попросить у меня массаж. Или не только массаж 💜","flirt":"","prize":""},"3":{"symbols":["💌"],"task":"Ты справляешься лучше, чем сам думаешь :) Люблю! ❤️","flirt":"","prize":""},"4":{"symbols":["🎬"],"task":"Сегодня пятница! Урааа! Хочешь, откроем бутылочку красного вина и посмотрим кино после отбоя?","flirt":"","prize":""},"5":{"symbols":["🚶"],"task":"Мы хотели поехать покупать тебе костюм, не отмазывайся)","flirt":"","prize":""},"6":{"symbols":["🤍"],"task":"Хочу валяться с тобой в кроватке весь день и никаких планов. А дети пусть гребутся сами со всей бытовухой и Роней.","flirt":"","prize":""},"7":{"symbols":["💌","🎁"],"task":"Понедельник не обязан быть тяжёлым. Сегодня у тебя подарочный минет. Просто потому что ❤️","flirt":"","prize":""},"8":{"symbols":["💌"],"task":"Хороший день, чтобы сделать какое-нибудь маленькое дело, которое давно откладывал. А потом похвалить себя. И меня ❤️ Люблю тебя очень ❤️","flirt":"","prize":""},"9":{"symbols":["💌"],"task":"Пусть сегодня всё важное случается вовремя, а неважное подождёт ❤️","flirt":"","prize":""},"10":{"symbols":["💌"],"task":"Гори, но не сжигай. Гори, чтобы светить. Сегодня особенно ❤️","flirt":"","prize":""},"11":{"symbols":["⭐","🤍"],"task":"Хорошая новость: завтра старшенькие уедут на три дня, и мы сможем выдохнуть! Давай наконец сдадим Аврору бабушке с ночевой и кайфанем от души! Целых два дня только для нас 💛 (ну пожалуйста)","flirt":"","prize":""},"12":{"symbols":["🤍"],"task":"Каждый раз радуюсь, что тогда, в закрытом апреле 20-го, мы выбрались в парк и больше не расставались. Спасибо за всё, что ты для меня делаешь каждый день 🤍","flirt":"","prize":""},"13":{"symbols":["💌"],"task":"Ты — мой дом, мой источник радости и моё место силы. Спасибо, что ты есть. Люблю тебя больше, чем умею говорить об этом ❤️","flirt":"","prize":""},"14":{"symbols":["⭐"],"task":"Новая неделя — и всё ближе к новогодним 🎆 Начни её с чего-то приятного для себя! (где-то на этом моменте мне надоело придумывать глупые романтичные фразочки, ты знаешь, что это не мое, но зато я обожаю тебя ❤️)","flirt":"","prize":""},"15":{"symbols":["💌"],"task":"Мне нравится все, что ты делаешь для нас. Это бесценно. И я очень благодарна, что именно ты — мой муж ❤️","flirt":"","prize":""},"16":{"symbols":["💌"],"task":"Пусть день будет таким же замечательным, как и ты сам ❤️","flirt":"","prize":""},"17":{"symbols":["💌"],"task":"Сегодня посуду моешь ты :)","flirt":"","prize":""},"18":{"symbols":["🎬"],"task":"Давай сходим в кино. Голодные игры и плетеный муж все еще нас ждут)","flirt":"","prize":""},"19":{"symbols":["💌"],"task":"Лучшая часть моего утра — это ты. Мне нравится просыпаться рядом с тобой ❤️ Хочешь минет?)))","flirt":"","prize":""},"20":{"symbols":["💌"],"task":"Среди всей этой бытовухи, детей, школы, тренировок, кучи работы, уборки и собачек - главное не терять друг друга и любовь ❤️","flirt":"","prize":""},"21":{"symbols":["💌"],"task":"Ты приносишь в мою жизнь спокойствие и радость. Пусть эта неделя будет такой же ❤️","flirt":"","prize":""},"22":{"symbols":["💌","🔥"],"task":"Ты — моя маленькая радость. И сегодня её можно не откладывать. Чем тебя порадовать?","flirt":"","prize":""},"23":{"symbols":["❤️","💌"],"task":"Это мой самый любимый день в году. Спасибо, что выбрал меня. Люблю тебя бесконечно. С годовщиной, мой родной.","flirt":"","prize":"","heart":true},"24":{"symbols":["💌","🔥"],"task":"Мне очень хорошо с тобой. Даже когда мы молчим. Даже когда ты меня бесишь. Всегда ❤️","flirt":"","prize":""},"25":{"symbols":["🎬"],"task":"Давай закажем еду, наденем самые уютные пижамки и посмотрим новогодний фильм, скоро праздники, подарочки, выходные!","flirt":"","prize":""},"26":{"symbols":["🔥"],"task":"Ты сделал в этом году больше, чем кажется. Я это знаю и горжусь тобой ❤️","flirt":"","prize":""},"27":{"symbols":["⭐"],"task":"Я счастлива, что у меня есть ты ❤️ денежки на карточке на покупку подарочков очень даже приветствуются)","flirt":"","prize":""},"28":{"symbols":["💌","🔥"],"task":"Ты — моя опора. Последняя неделя года — время начинать выдыхать)","flirt":"","prize":""},"29":{"symbols":["💌"],"task":"Мне никогда и ни с кем не было так хорошо, легко, комфортно и спокойно, как с тобой. Почти 7 лет и я люблю тебя только больше ❤️","flirt":"","prize":""},"30":{"symbols":["⭐","🍽️"],"task":"Сижу и думаю: может, мне пригласить тебя на романтический ужин? Но только с последующим завтраком! В загородном отеле и БЕЗ детей! Тем более впереди много выходных)","flirt":"","prize":""},"31":{"symbols":["⭐","🎁"],"task":"Сегодня загадываем желания. Моё уже сбылось — я рядом с тобой. С Новым годом, любимый. Пусть следующий год будет ещё лучше ❤️","flirt":"","prize":""}};</script>
+  <script>
+const grid=document.querySelector(".grid"),dialog=document.querySelector("dialog"),titleEl=document.querySelector("#title"),symbolsEl=document.querySelector("#symbols"),taskEl=document.querySelector("#task"),descriptionEl=document.querySelector("#description"),flirtEl=document.querySelector("#flirt"),heartEl=document.querySelector("#heart"),prizeEl=document.querySelector("#prize"),detailEl=document.querySelector("#detail"),noticeEl=document.querySelector("#notice"),dicePanel=document.querySelector("#dice-panel"),diceFace=document.querySelector("#dice-face"),closeButton=document.querySelector("#close"),confettiLayer=document.querySelector(".confetti-layer"),snowLayer=document.querySelector(".snow"),bokehLayer=document.querySelector(".bokeh"),faces=["⚀","⚁","⚂","⚃","⚄","⚅"],totalDays=31,timezone="Europe/Moscow",storageKey="advent_progress",lockedMessages=["Чуть-чуть терпения, солнышко. Этот подарочек откроется только в свой день.","Ой, какой нетерпеливый! Подожди немножко, окошко откроется в свой день.","Пока рано! Этот подарок ждёт своего дня, потерпи чуть-чуть.","Не спеши, любимый. Окошко откроется только в нужный день.","Здесь пока тихо. Подожди чуть-чуть, и оно откроется в свой день.","Сюрприз ещё в пути. Откроется только в нужный день, потерпи.","Ещё не время! Это окошко оживёт только в свой день.","Терпение — тоже часть подарка. Открывается в свой день.","Подарок ещё спит. Разбудим его в нужный день, чуть-чуть подожди.","Рано, любимый. Этот день ещё не наступил, загляни в свой день.","Окошко закрыто до своего дня. Потерпи немножко, солнышко.","Не торопись, всё самое вкусное впереди. Откроется в свой день.","Тссс, ещё рано. Этот сюрприз откроется только в свой день.","Чуть-чуть подожди, и этот день станет твоим. Откроется в нужный день.","Любопытство — это здорово, но подождать придётся. Откроется в свой день.","Ещё не сегодня. Этот подарок откроется только в свой день.","Надо чуть-чуть подождать, солнышко. Окошко откроется в нужный день.","Вижу, ты торопишься! Но этот день ещё не пришёл, подожди.","Здесь пока закрыто. Приходи в свой день, и всё откроется.","Время ещё не пришло. Потерпи немножко, любимый.","Сюрпризы любят ждать. Этот откроется в свой день, чуть-чуть терпения.","Пока заперто. Откроется ровно в свой день, обещаю.","Ещё немножко, и этот подарок станет доступен в свой день.","Сердечко подсказывает: ещё рано. Открывается в нужный день.","Этот день ещё впереди. Потерпи чуть-чуть, и он откроется.","Ты же не хочешь испортить сюрприз? Подожди до своего дня.","Чуть-чуть терпения, и твой подарок откроется в свой день.","Окошко спит до своего дня. Не буди его раньше времени.","Ещё не время, зайчик. Этот сюрприз ждёт свой день.","Почти, но не совсем! Откроется в свой день, потерпи немножко."],shuffleSeed=20261223,paletteCount=6,confettiColors=["#e15a5f","#e8c877","#79b892","#f7ecd2","#d98a97","#3c7f8a"],tasks=window.ADVENT_DATA;let animationTimer,giftOpening=!1;const yearEl=document.querySelector("#year");yearEl&&(yearEl.textContent=String(new Date().getFullYear()));function loadProgress(){try{return JSON.parse(localStorage.getItem(storageKey)||"{}")}catch{return{}}}function saveProgress(e){try{localStorage.setItem(storageKey,JSON.stringify(e))}catch(t){console.error("Не удалось сохранить прогресс",t)}}function todayInZone(){const e=new Intl.DateTimeFormat("en-CA",{timeZone:timezone,year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date),t=n=>Number(e.find(o=>o.type===n).value);return{month:t("month"),day:t("day")}}function isUnlocked(e){const t=todayInZone();return t.month===12&&t.day===e}function getDayData(e){const t=loadProgress(),n=String(e),o=n in t;if(!isUnlocked(e)&&!o)return{status:"locked"};const r=tasks[e];if(!r)return{status:"missing"};const i=!o;let c=o?t[n]:null;return i&&(r.dice&&(c=Math.floor(Math.random()*6)+1),t[n]=c,saveProgress(t)),{status:"ok",data:{day:e,title:r.title||`${e} декабря`,symbols:r.symbols||[],task:r.task||"",description:r.description||"",flirt:r.flirt||"",prize:r.prize||"",heart:r.heart===!0,dice:c,multiplier:r.multiplier||null,firstOpen:i}}}function mulberry32(e){let t=e;return function(){t|=0,t=t+1831565813|0;let o=Math.imul(t^t>>>15,1|t);return o=o+Math.imul(o^o>>>7,61|o)^o,((o^o>>>14)>>>0)/4294967296}}function shuffled(e,t){const n=mulberry32(t),o=e.slice();for(let r=o.length-1;r>0;r-=1){const i=Math.floor(n()*(r+1));[o[r],o[i]]=[o[i],o[r]]}return o}function giftMarkup(e){return['<span class="gift__box" aria-hidden="true">','<span class="gift__body"></span>','<span class="gift__ribbon-v"></span>','<span class="gift__ribbon-h"></span>','<span class="gift__lid"></span>','<span class="gift__bow"><i></i><i></i></span>',`<span class="gift__tag">${e}</span>`,"</span>"].join("")}function decorate(){const e=window.matchMedia("(prefers-reduced-motion: reduce)").matches;for(let t=0;t<30;t+=1){const n=document.createElement("span");n.style.left=`${Math.random()*100}%`,n.style.setProperty("--size",`${2+Math.random()*4}px`),n.style.setProperty("--dur",`${8+Math.random()*10}s`),n.style.setProperty("--delay",`${-Math.random()*12}s`),n.style.setProperty("--drift",`${-30+Math.random()*60}px`),snowLayer.append(n)}for(let t=0;t<12;t+=1){const n=document.createElement("span");n.style.left=`${Math.random()*100}%`,n.style.top=`${Math.random()*100}%`,n.style.setProperty("--size",`${40+Math.random()*120}px`),n.style.setProperty("--dur",`${10+Math.random()*12}s`),n.style.setProperty("--delay",`${-Math.random()*10}s`),bokehLayer.append(n)}if(!e)for(let t=0;t<16;t+=1){const n=document.createElement("span");n.className="confetti",n.style.left=`${Math.random()*100}%`,n.style.setProperty("--c",confettiColors[t%confettiColors.length]),n.style.setProperty("--dur",`${9+Math.random()*10}s`),n.style.setProperty("--delay",`${-Math.random()*14}s`),n.style.setProperty("--drift",`${-40+Math.random()*80}px`),confettiLayer.append(n)}}function burst(e){const t=e.getBoundingClientRect(),n=t.left+t.width/2,o=t.top+t.height/2,i=window.matchMedia("(prefers-reduced-motion: reduce)").matches?8:22;for(let c=0;c<i;c+=1){const s=document.createElement("span");s.className="confetti-burst",s.style.left=`${n}px`,s.style.top=`${o}px`,s.style.setProperty("--dx",`${(Math.random()-.5)*220}px`),s.style.setProperty("--dy",`${-40-Math.random()*180}px`),s.style.setProperty("--rot",`${Math.random()*720-360}deg`),s.style.setProperty("--c",confettiColors[c%confettiColors.length]),s.style.animationDelay=`${Math.random()*.08}s`,s.addEventListener("animationend",()=>s.remove(),{once:!0}),confettiLayer.append(s)}}function resetDialog(e){clearTimeout(animationTimer),titleEl.textContent=`${e} декабря`,heartEl.hidden=!0,symbolsEl.textContent="",symbolsEl.hidden=!0,taskEl.textContent="",descriptionEl.textContent="",descriptionEl.hidden=!0,flirtEl.textContent="",flirtEl.hidden=!0,prizeEl.textContent="",prizeEl.hidden=!0,detailEl.textContent="",noticeEl.textContent="",noticeEl.hidden=!0,dicePanel.hidden=!0,diceFace.classList.remove("rolling")}function diceText(e){return e.multiplier?`На кубике выпало ${e.dice}. ${e.dice} × ${e.multiplier} = ${e.dice*e.multiplier}.`:`На кубике выпало ${e.dice}.`}function renderTask(e){titleEl.textContent=e.title||`${e.day} декабря`,heartEl.hidden=e.heart!==!0;const t=Array.isArray(e.symbols)?e.symbols.join(" "):"";symbolsEl.textContent=t,symbolsEl.hidden=!t,taskEl.textContent=e.task||"",descriptionEl.textContent=e.description||"",descriptionEl.hidden=!e.description,flirtEl.textContent=e.flirt||"",flirtEl.hidden=!e.flirt,prizeEl.textContent=e.prize?`Приз дня: ${e.prize}`:"",prizeEl.hidden=!e.prize,noticeEl.textContent="",noticeEl.hidden=!0,dicePanel.hidden=!e.dice,e.dice&&(diceFace.textContent=faces[e.dice-1]||"🎲",detailEl.textContent=diceText(e))}function rollDice(e){clearTimeout(animationTimer),diceFace.classList.remove("rolling"),diceFace.offsetWidth,diceFace.textContent="🎲",detailEl.textContent="Кубик бросается…",diceFace.classList.add("rolling"),animationTimer=setTimeout(()=>{diceFace.textContent=faces[e.dice-1]||"🎲",detailEl.textContent=diceText(e),diceFace.classList.remove("rolling")},1500)}function showNotice(e){noticeEl.textContent=e,noticeEl.hidden=!1}function showDialog(){dialog.open||dialog.showModal()}function markOpened(e){e.classList.remove("is-opening"),e.classList.add("is-opened")}function openGift(e,t){if(giftOpening||dialog.open)return;giftOpening=!0,resetDialog(e);const n=getDayData(e);if(n.status==="locked"){showNotice(lockedMessages[Math.floor(Math.random()*lockedMessages.length)]),showDialog(),giftOpening=!1;return}if(n.status!=="ok"){showNotice("Не удалось открыть задание. Попробуйте ещё раз."),showDialog(),giftOpening=!1;return}const o=n.data;if(renderTask(o),!(o.firstOpen&&!t.classList.contains("is-opened"))){markOpened(t),showDialog(),giftOpening=!1,o.dice&&o.firstOpen&&rollDice(o);return}t.classList.add("is-opening"),burst(t);let i=!1;const c=()=>{i||(i=!0,markOpened(t),showDialog(),giftOpening=!1,o.dice&&rollDice(o))};t.addEventListener("animationend",c,{once:!0}),setTimeout(c,1e3)}function refreshProgress(){const e=new Set(Object.keys(loadProgress()).map(Number));for(const t of grid.querySelectorAll(".gift"))t.classList.toggle("is-opened",e.has(Number(t.dataset.day)))}decorate();const days=Array.from({length:totalDays},(e,t)=>t+1),order=shuffled(days,shuffleSeed),visualRandom=mulberry32(99173);for(const e of order){const t=document.createElement("button");t.type="button",t.className=`gift gift--c${e%paletteCount+1}`,t.dataset.day=String(e),t.setAttribute("aria-label",`${e} декабря`),t.style.setProperty("--rotate",`${(visualRandom()*12-6).toFixed(2)}deg`),t.style.setProperty("--lift",`${(visualRandom()*16-8).toFixed(1)}px`),t.style.setProperty("--scale",(.93+visualRandom()*.14).toFixed(3)),e===totalDays&&t.classList.add("gift--final"),t.innerHTML=giftMarkup(e),t.addEventListener("click",()=>openGift(e,t)),grid.append(t)}closeButton.addEventListener("click",()=>{clearTimeout(animationTimer),dialog.close()}),dialog.addEventListener("click",e=>{if(e.target!==dialog)return;const t=dialog.getBoundingClientRect();e.clientX>=t.left&&e.clientX<=t.right&&e.clientY>=t.top&&e.clientY<=t.bottom||(clearTimeout(animationTimer),dialog.close())}),refreshProgress(),window.addEventListener("pageshow",refreshProgress),document.addEventListener("visibilitychange",()=>{document.hidden||refreshProgress()});
+  </script>
+</body>
+</html>
